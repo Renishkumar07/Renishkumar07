@@ -25,23 +25,10 @@ I combine **analytical thinking with technical skills** to uncover patterns, tre
 > **Microsoft Excel, Python, Power BI, SQL**
 
 <p align="left">
-  <img src="https://cdn.worldvectorlogo.com/logos/excel-4.svg" alt="Excel" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://www.svgrepo.com/show/452091/python.svg" alt="Python" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://www.svgrepo.com/show/255832/sql.svg" alt="SQL" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://static.cdnlogo.com/logos/m/10/mysql.svg" alt="MySQL" width="48" height="48"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/excel-4.svg" alt="Excel" width="55" height="55"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://www.svgrepo.com/show/452091/python.svg" alt="Python" width="55" height="55"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="55" height="55"/>&nbsp;&nbsp;&nbsp;
+  <img src="https://www.svgrepo.com/show/255832/sql.svg" alt="SQL" width="55" height="55"/>
 </p>
 
 ---
@@ -73,9 +60,8 @@ I build **real-world data analytics projects** covering:
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Renishkumar07&show_icons=true&theme=tokyonight&hide_border=true" alt="Renishkumar's GitHub Stats" width="48%"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renishkumar07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="45%"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Renishkumar07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Renishkumar's GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renishkumar07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 ---
