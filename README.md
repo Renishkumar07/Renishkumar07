@@ -57,13 +57,4 @@ I build **real-world data analytics projects** covering:
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Renishkumar07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Renishkumar's GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renishkumar07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
----
-
 *⭐ If you find my work valuable, feel free to star the repositories and connect with me!*
