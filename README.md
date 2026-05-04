@@ -1,6 +1,6 @@
 # Hi 👋, I'm Renishkumar Mavani
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Aspiring+Data+Analyst;Transforming+Raw+Data+Into+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Data+Analyst;Transforming+Raw+Data+Into+Insights;SQL+%7C+Python+%7C+Power+BI+%7C+Excel)](https://git.io/typing-svg)
 
 <img align="right" alt="Data Analysis GIF" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
@@ -12,7 +12,7 @@
 
 ## 💡 About Me
 
-I'm an **aspiring Data Analyst** passionate about transforming raw, messy data into **clear, actionable business insights**. I love digging into datasets, building dashboards, and telling stories through data.
+I'm an **Data Analyst** passionate about transforming raw, messy data into **clear, actionable business insights**. I love digging into datasets, building dashboards, and telling stories through data.
 
 I combine **analytical thinking with technical skills** to uncover patterns, trends, and opportunities that drive smarter decisions.
 
